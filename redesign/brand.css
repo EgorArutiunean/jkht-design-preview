@@ -2074,6 +2074,10 @@ html:has(.parking-viewer[open].parking-viewer--had-scrollbar) {
   .jkht-preview #ip9xiczj9_0 #ixla6u05q_0 { grid-template-columns: 1fr auto; }
 }
 
+@media (min-width: 601px) and (width < 1240px) {
+  .jkht-preview #ip9xiczj9_0 #ixla6u05q_0 { margin-right: 54px !important; }
+}
+
 @media (max-width: 600px) {
   .jkht-preview #ip9xiczj9_0 #iqwxmoxzf_0 {
     padding-block: 8px 5px !important;
