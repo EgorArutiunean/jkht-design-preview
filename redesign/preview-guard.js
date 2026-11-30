@@ -405,7 +405,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const content = panel?.querySelector('.side-panel__content');
   if (!open || !close || !mask || !content) return;
 
-  const compactMenu = matchMedia('(width < 1240px)');
+  const compactMenu = matchMedia('(width < 768px)');
   open.setAttribute('aria-controls', content.id);
   open.setAttribute('aria-expanded', 'false');
   mask.setAttribute('aria-hidden', 'true');
