@@ -406,25 +406,12 @@ document.addEventListener('DOMContentLoaded', () => {
   if (!open || !close || !mask || !content) return;
 
   const compactMenu = matchMedia('(width < 768px)');
-  open.setAttribute('aria-controls', content.id);
-  open.setAttribute('aria-expanded', 'false');
   mask.setAttribute('aria-hidden', 'true');
   content.setAttribute('role', 'dialog');
   content.setAttribute('aria-modal', 'true');
   content.setAttribute('aria-label', 'Меню сайта');
   content.setAttribute('aria-hidden', 'true');
   content.inert = true;
-  for (const [button, label] of [[open, 'Открыть меню'], [close, 'Закрыть меню']]) {
-    button.setAttribute('role', 'button');
-    button.setAttribute('aria-label', label);
-    button.tabIndex = 0;
-    button.addEventListener('keydown', (event) => {
-      if (event.key === 'Enter' || event.key === ' ') {
-        event.preventDefault();
-        button.click();
-      }
-    });
-  }
 
   function showMenu(visible) {
     if (visible === panel.classList.contains('jkht-menu-open')) return;
